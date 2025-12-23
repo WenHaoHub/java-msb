@@ -1,0 +1,4 @@
+0:0:0:0:0:0:0:1 - - [15/Nov/2022:19:25:52 +0800] "GET /testwebproject HTTP/1.1" 302 - http-bio-8080-exec-1 0
+0:0:0:0:0:0:0:1 - - [15/Nov/2022:19:25:52 +0800] "GET /testwebproject/ HTTP/1.1" 200 52 http-bio-8080-exec-3 379
+0:0:0:0:0:0:0:1 - - [15/Nov/2022:19:27:02 +0800] "GET /testwebproject HTTP/1.1" 302 - http-bio-8080-exec-1 0
+0:0:0:0:0:0:0:1 - - [15/Nov/2022:19:27:02 +0800] "GET /testwebproject/ HTTP/1.1" 200 52 http-bio-8080-exec-3 36

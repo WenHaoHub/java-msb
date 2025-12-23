@@ -1,0 +1,14 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="TestSpringMVC:war">
+    <output-path>$PROJECT_DIR$/TestSpringMVC/target</output-path>
+    <properties id="maven-jee-properties">
+      <options>
+        <module>TestSpringMVC</module>
+        <packaging>war</packaging>
+      </options>
+    </properties>
+    <root id="archive" name="TestSpringMVC-1.0-SNAPSHOT.war">
+      <element id="artifact" artifact-name="TestSpringMVC:war exploded" />
+    </root>
+  </artifact>
+</component>

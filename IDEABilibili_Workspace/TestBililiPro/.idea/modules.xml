@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/TestBililiPro.iml" filepath="$PROJECT_DIR$/TestBililiPro.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TestFirstModule/TestFirstModule.iml" filepath="$PROJECT_DIR$/TestFirstModule/TestFirstModule.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TestJDBC/TestJDBC.iml" filepath="$PROJECT_DIR$/TestJDBC/TestJDBC.iml" />
+    </modules>
+  </component>
+</project>

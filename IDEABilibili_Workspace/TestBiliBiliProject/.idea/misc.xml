@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="FrameworkDetectionExcludesConfiguration">
+    <file type="web" url="file://$PROJECT_DIR$/TestSpringMVC" />
+    <file type="web" url="file://$PROJECT_DIR$/TestSSM" />
+    <file type="web" url="file://$PROJECT_DIR$/TestWebProject" />
+  </component>
+  <component name="JavaScriptSettings">
+    <option name="languageLevel" value="ES6" />
+  </component>
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/TestJarProject/pom.xml" />
+        <option value="$PROJECT_DIR$/TestMyBatis01/pom.xml" />
+        <option value="$PROJECT_DIR$/TestMyBatis02/pom.xml" />
+        <option value="$PROJECT_DIR$/TestSpring01/pom.xml" />
+        <option value="$PROJECT_DIR$/TestWebProject/pom.xml" />
+        <option value="$PROJECT_DIR$/TestSpringMVC/pom.xml" />
+        <option value="$PROJECT_DIR$/TestSSM/pom.xml" />
+        <option value="$PROJECT_DIR$/TestSpringBoot/pom.xml" />
+      </list>
+    </option>
+  </component>
+</project>

@@ -1,0 +1,7 @@
+0:0:0:0:0:0:0:1 - - [22/Nov/2022:17:24:13 +0800] "GET /testssm//findAllBooks HTTP/1.1" 200 52 http-bio-8888-exec-1 579
+0:0:0:0:0:0:0:1 - - [22/Nov/2022:17:24:13 +0800] "GET /favicon.ico HTTP/1.1" 404 - http-bio-8888-exec-3 0
+0:0:0:0:0:0:0:1 - - [22/Nov/2022:19:03:17 +0800] "GET /testssm/findAllBooks HTTP/1.1" 200 52 http-bio-8888-exec-1 263
+0:0:0:0:0:0:0:1 - - [22/Nov/2022:19:07:08 +0800] "GET /testssm/findAllBooks HTTP/1.1" 500 4575 http-bio-8888-exec-1 262
+0:0:0:0:0:0:0:1 - - [22/Nov/2022:19:10:27 +0800] "GET /testssm/findAllBooks HTTP/1.1" 404 - http-nio-8888-exec-1 0
+0:0:0:0:0:0:0:1 - - [22/Nov/2022:19:11:08 +0800] "GET /ssm/findAllBooks HTTP/1.1" 200 28 http-nio-8888-exec-2 395
+0:0:0:0:0:0:0:1 - - [22/Nov/2022:19:14:17 +0800] "GET /ssm/findAllBooks HTTP/1.1" 200 76 http-nio-8888-exec-1 419

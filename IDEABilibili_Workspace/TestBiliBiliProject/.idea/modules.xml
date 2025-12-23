@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/TestBiliBiliProject.iml" filepath="$PROJECT_DIR$/.idea/TestBiliBiliProject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TestJarProject/TestJarProject.iml" filepath="$PROJECT_DIR$/TestJarProject/TestJarProject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TestMyBatis01/TestMyBatis01.iml" filepath="$PROJECT_DIR$/TestMyBatis01/TestMyBatis01.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TestMyBatis02/TestMyBatis02.iml" filepath="$PROJECT_DIR$/TestMyBatis02/TestMyBatis02.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TestSSM/TestSSM.iml" filepath="$PROJECT_DIR$/TestSSM/TestSSM.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TestSpring01/TestSpring01.iml" filepath="$PROJECT_DIR$/TestSpring01/TestSpring01.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TestSpringBoot/TestSpringBoot.iml" filepath="$PROJECT_DIR$/TestSpringBoot/TestSpringBoot.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TestSpringMVC/TestSpringMVC.iml" filepath="$PROJECT_DIR$/TestSpringMVC/TestSpringMVC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TestWebProject/TestWebProject.iml" filepath="$PROJECT_DIR$/TestWebProject/TestWebProject.iml" />
+    </modules>
+  </component>
+</project>

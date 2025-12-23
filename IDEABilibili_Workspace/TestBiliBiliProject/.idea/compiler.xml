@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="TestSSM" />
+        <module name="TestSpring01" />
+        <module name="TestMyBatis02" />
+        <module name="TestSpringMVC" />
+        <module name="TestJarProject" />
+        <module name="TestMyBatis01" />
+        <module name="TestWebProject" />
+        <module name="TestSpringBoot" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="TestJarProject" target="1.5" />
+      <module name="TestMyBatis01" target="1.5" />
+      <module name="TestMyBatis02" target="1.5" />
+      <module name="TestSpring01" target="1.5" />
+      <module name="TestSpringBoot" target="1.5" />
+      <module name="TestSpringMVC" target="1.5" />
+      <module name="TestSSM" target="1.5" />
+      <module name="TestWebPro" target="1.5" />
+      <module name="TestWebProject" target="1.5" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
